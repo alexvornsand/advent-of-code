@@ -1,6 +1,8 @@
 {
   "python.formatting.provider": "none",
 
+  "editor.inlineSuggest.enabled": false,
+
   "ruff.lint.enable": true,
   "ruff.format.enable": true,
 
